@@ -1,16 +1,15 @@
 {
-  "version": "1.0.15",
-  "versionCode": 16,
+  "version": "1.0.16",
+  "versionCode": 17,
   "releaseDate": "2026-12-25",
-  "title": "Darker aurora header & refined footer",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v16/not-page.apk",
+  "title": "Cards above ink & cleaner quick dock",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v17/not-page.apk",
   "sizeLabel": "7.3MB",
   "notes": [
-    "Deep obsidian header backdrop accented with rich royal indigo, violet, and cyan dark aurora blooms",
-    "Redesigned spacious creator footer with crisp divider and comfortable breathing room around credits, contact, and update controls",
-    "Subtle aurora rim glows on Search workbooks, toolbar docks, workbook cards, and the dotted New Workbook card",
-    "Upgraded launch screen with drifting aurora curtains and clean single credit line",
-    "One-time scrollable What's New popup that stays dismissed after closing until the next update"
+    "Inserted Formula, Reaction, and Chemical Test cards now stay cleanly on top of existing handwriting (PDF pages and photos remain underneath ink)",
+    "Removed the numeric shape counter badge from the floating Quick Dock ball and Undo Shape button for a cleaner look",
+    "Added a Remove Last Card button in the Quick Dock to delete inserted formula, reaction, or test cards with one tap (including undo support)",
+    "Includes previous fixes: rock-solid anchored zoom, auto Hand mode for cards & shapes, two-finger pinch zoom on cards, and full Chemical Test tricks on flashcards & inserted cards"
   ],
-  "sha256": "ddc06113061c31bef16fa534df37d5ece24ca42d4f631e90d711f1384ccd0637"
+  "sha256": "312a9ea9a7e2928d8d76c152ce825539524fb2af50b47f7904d85dc7198d22b8"
 }
