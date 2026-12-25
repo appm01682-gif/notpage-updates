@@ -1,12 +1,16 @@
 {
-  "version": "1.0.14",
-  "versionCode": 15,
+  "version": "1.0.15",
+  "versionCode": 16,
   "releaseDate": "2026-12-25",
-  "title": "Pehla auto update",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v15/not-page.apk",
-  "sizeLabel": "7.2MB",
+  "title": "Darker aurora header & refined footer",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v16/not-page.apk",
+  "sizeLabel": "7.3MB",
   "notes": [
-    "Auto update system test"
+    "Deep obsidian header backdrop accented with rich royal indigo, violet, and cyan dark aurora blooms",
+    "Redesigned spacious creator footer with crisp divider and comfortable breathing room around credits, contact, and update controls",
+    "Subtle aurora rim glows on Search workbooks, toolbar docks, workbook cards, and the dotted New Workbook card",
+    "Upgraded launch screen with drifting aurora curtains and clean single credit line",
+    "One-time scrollable What's New popup that stays dismissed after closing until the next update"
   ],
-  "sha256": "5303f8d03ec070683fe2bccdffa391f825e97bca3ac3da93dc95fe3cbf28626a"
+  "sha256": "ddc06113061c31bef16fa534df37d5ece24ca42d4f631e90d711f1384ccd0637"
 }
