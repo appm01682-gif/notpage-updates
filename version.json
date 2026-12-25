@@ -1,15 +1,15 @@
 {
-  "version": "1.0.16",
-  "versionCode": 17,
+  "version": "1.0.17",
+  "versionCode": 18,
   "releaseDate": "2026-12-25",
-  "title": "Cards above ink & cleaner quick dock",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v17/not-page.apk",
+  "title": "All 55 Interactive Labs & Benzene Zoom View",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v18/not-page.apk",
   "sizeLabel": "7.3MB",
   "notes": [
-    "Inserted Formula, Reaction, and Chemical Test cards now stay cleanly on top of existing handwriting (PDF pages and photos remain underneath ink)",
-    "Removed the numeric shape counter badge from the floating Quick Dock ball and Undo Shape button for a cleaner look",
-    "Added a Remove Last Card button in the Quick Dock to delete inserted formula, reaction, or test cards with one tap (including undo support)",
-    "Includes previous fixes: rock-solid anchored zoom, auto Hand mode for cards & shapes, two-finger pinch zoom on cards, and full Chemical Test tricks on flashcards & inserted cards"
+    "ALL 55 Class 12 Named Reactions & Chemical Tests now have live, interactive offline lab simulations right from the 'Let's Try' button!",
+    "NEW Glowing Molecule Zoom Lens: benzene, phenol, aniline, diazonium, azo dyes (–N=N–), biphenyl, phthalimide & key functional structures pop up right beside the zoomed-in tube",
+    "Verified 3-tube interactive racks for Lucas (3° instant white, 2° 5 min, 1° hazy only on heat), Victor Meyer's (R–B–C), Hinsberg (S–I–N), alc. AgNO₃, and HNO₂ Amines",
+    "Added instant search + chapter filter tabs inside the Lab Switcher sheet so you can jump to any of the 55 labs in one tap"
   ],
-  "sha256": "312a9ea9a7e2928d8d76c152ce825539524fb2af50b47f7904d85dc7198d22b8"
+  "sha256": "329ea8f234c42c01214d403d5645dbf3695e2aa023528ec1ebaa6aa3fe023d06"
 }
