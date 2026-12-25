@@ -1,17 +1,12 @@
 {
-  "version": "1.0.13",
-  "versionCode": 14,
+  "version": "1.0.14",
+  "versionCode": 15,
   "releaseDate": "2026-12-25",
-  "title": "Class 12 Study Upgrade",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v14/not-page.apk",
+  "title": "Pehla auto update",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v15/not-page.apk",
   "sizeLabel": "7.2MB",
   "notes": [
-    "Ambient dark loading screen with smooth progress bar",
-    "NCERT-ordered Class 12 formulas with crisp single-line alignment",
-    "22 CBSE Chemical Tests deck with tricks and best uses",
-    "Fixed flashcard spacing and overlap on mobile screens",
-    "Instant 5-second copy & paste pill and clean toast positioning",
-    "Reliable Back navigation back to the Workbooks home screen"
+    "Auto update system test"
   ],
-  "sha256": "c56b67fa7ceddf0ac9da3a4c743801f466d95f9d5a8efc57257e629358b71d43"
+  "sha256": "5303f8d03ec070683fe2bccdffa391f825e97bca3ac3da93dc95fe3cbf28626a"
 }
