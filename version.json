@@ -1,15 +1,16 @@
 {
-  "version": "1.0.17",
-  "versionCode": 18,
-  "releaseDate": "2026-12-25",
-  "title": "All 55 Interactive Labs & Benzene Zoom View",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v18/not-page.apk",
-  "sizeLabel": "7.3MB",
+  "version": "1.0.18",
+  "versionCode": 19,
+  "releaseDate": "2026-12-26",
+  "title": "New not.page Logo, Full Class 12 3D Lab & Story Time",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v19/not-page.apk",
+  "sizeLabel": "6.6MB",
   "notes": [
-    "ALL 55 Class 12 Named Reactions & Chemical Tests now have live, interactive offline lab simulations right from the 'Let's Try' button!",
-    "NEW Glowing Molecule Zoom Lens: benzene, phenol, aniline, diazonium, azo dyes (–N=N–), biphenyl, phthalimide & key functional structures pop up right beside the zoomed-in tube",
-    "Verified 3-tube interactive racks for Lucas (3° instant white, 2° 5 min, 1° hazy only on heat), Victor Meyer's (R–B–C), Hinsberg (S–I–N), alc. AgNO₃, and HNO₂ Amines",
-    "Added instant search + chapter filter tabs inside the Lab Switcher sheet so you can jump to any of the 55 labs in one tap"
+    "Brand-new not.page app icon & in-app logo with an ambient aurora loading screen (blueprint grid, cyan-violet-orchid glow & sparkles)",
+    "Complete NCERT Class 12 3D Studio expansion: 37 chapters, 137 sub-topics & 45 interactive 3D scenes across Physics, Chemistry & Maths",
+    "8 new real-world 3D experiments (Glass Rod + Silk Cloth Charge Conservation with glowing electron arcs, Coulomb's Law, TIR Laser, Nuclear Fission, Rutherford Scattering, Malus Polariser, Single-Slit Diffraction & Rectifier) plus scientist 'Given by' credits",
+    "Upgraded mobile Story Time & 3D quality: crisp live readout bar beneath the canvas (no clipped/overlapping labels), spacious 1–4 act controls, portrait auto-framing, front-facing camera guard & studio lighting reflections",
+    "Fixed Story Time startup crash, formula display typos, and mismatched formula-to-topic links across Physics, Chemistry & Maths"
   ],
-  "sha256": "329ea8f234c42c01214d403d5645dbf3695e2aa023528ec1ebaa6aa3fe023d06"
+  "sha256": "2df2a9d9108853b7ef03806aa2144fc9ba59ce5421a2c303bac8364ff39f8a46"
 }
