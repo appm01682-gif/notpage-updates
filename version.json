@@ -1,10 +1,10 @@
 {
-  "version": "1.0.21",
-  "versionCode": 22,
-  "releaseDate": "2026-12-27",
+  "version": "1.0.22",
+  "versionCode": 23,
+  "releaseDate": "2026-12-28",
   "title": "New not.page Logo, Full Class 12 3D Lab & Story Time",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v22/not-page.apk",
-  "sizeLabel": "6.7MB",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v23/not-page.apk",
+  "sizeLabel": "6.8MB",
   "notes": [
     "Brand-new not.page app icon & in-app logo with an ambient aurora loading screen (blueprint grid, cyan-violet-orchid glow & sparkles)",
     "Complete NCERT Class 12 3D Studio expansion: 37 chapters, 137 sub-topics & 45 interactive 3D scenes across Physics, Chemistry & Maths",
@@ -12,5 +12,5 @@
     "Upgraded mobile Story Time & 3D quality: crisp live readout bar beneath the canvas (no clipped/overlapping labels), spacious 1–4 act controls, portrait auto-framing, front-facing camera guard & studio lighting reflections",
     "Fixed Story Time startup crash, formula display typos, and mismatched formula-to-topic links across Physics, Chemistry & Maths"
   ],
-  "sha256": "c68f0e19ae4141fa3d171605d0c572738b294b007d56b1d41e7c06515db3a92b"
+  "sha256": "ac86b7b3d4b82af7f259c0f2f64796a5c2c334d215572275a30f6a9379d88c8e"
 }
