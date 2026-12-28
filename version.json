@@ -1,9 +1,9 @@
 {
-  "version": "1.0.24",
-  "versionCode": 25,
+  "version": "1.0.25",
+  "versionCode": 26,
   "releaseDate": "2026-12-28",
   "title": "New not.page Logo, Full Class 12 3D Lab & Story Time",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v25/not-page.apk",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v26/not-page.apk",
   "sizeLabel": "6.8MB",
   "notes": [
     "Brand-new not.page app icon & in-app logo with an ambient aurora loading screen (blueprint grid, cyan-violet-orchid glow & sparkles)",
@@ -12,5 +12,5 @@
     "Upgraded mobile Story Time & 3D quality: crisp live readout bar beneath the canvas (no clipped/overlapping labels), spacious 1–4 act controls, portrait auto-framing, front-facing camera guard & studio lighting reflections",
     "Fixed Story Time startup crash, formula display typos, and mismatched formula-to-topic links across Physics, Chemistry & Maths"
   ],
-  "sha256": "988fbc7c402dd1b27dcab649d5c5a050453757335a06a76e04e0091149b24a56"
+  "sha256": "b5e961f578eb80ab295ab8b139a17eef7d7f4760977a56723a8d0b2768d04cf7"
 }
