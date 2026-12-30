@@ -1,9 +1,9 @@
 {
-  "version": "1.0.26",
-  "versionCode": 27,
-  "releaseDate": "2026-12-29",
+  "version": "1.0.27",
+  "versionCode": 28,
+  "releaseDate": "2026-12-30",
   "title": "16 Multiplayer Games, Ludo, Snakes & Ladders, 2–4P Lobbies & Race Fixes",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v27/not-page.apk",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v28/not-page.apk",
   "sizeLabel": "6.9MB",
   "notes": [
     "Fixed Dino Run & Snake Arena multiplayer: added synced Ready + 3-2-1-GO countdown so everyone starts together, and when one player crashes the other player keeps running undisturbed while claiming the win",
@@ -12,5 +12,5 @@
     "Added synthesized sound effects across all 16 arcade games plus upgraded 3D Studio moods (Studio/Aurora/Blueprint), auto-spin, Story Time narration & completion chimes",
     "Cleaned up the Home screen footer by removing the Preview button"
   ],
-  "sha256": "9d15f765af774f44fd70cd42bb580cab59506c0c9016d9fec2c8805d9b2bb5cd"
+  "sha256": "43c735fd68dc4b6442e8d7d11c5bd6bfc85b9147e10f0fa3e0cf7a297ab440f2"
 }
