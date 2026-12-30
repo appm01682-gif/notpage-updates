@@ -1,16 +1,12 @@
 {
-  "version": "1.0.27",
-  "versionCode": 28,
+  "version": "1.0.28",
+  "versionCode": 29,
   "releaseDate": "2026-12-30",
-  "title": "16 Multiplayer Games, Ludo, Snakes & Ladders, 2–4P Lobbies & Race Fixes",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v28/not-page.apk",
+  "title": "Bug fixes",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v29/not-page.apk",
   "sizeLabel": "6.9MB",
   "notes": [
-    "Fixed Dino Run & Snake Arena multiplayer: added synced Ready + 3-2-1-GO countdown so everyone starts together, and when one player crashes the other player keeps running undisturbed while claiming the win",
-    "Added 2 brand-new Aurora-themed games: Ludo and Snakes & Ladders (now 16 total games!) with smooth 2–4 player rooms, Bot AI, Pass & Play, animated dice & custom sound effects",
-    "Added 2P / 3P / 4P lobby size selector when creating rooms — keep all your friends together and switch freely across all 16 games live",
-    "Added synthesized sound effects across all 16 arcade games plus upgraded 3D Studio moods (Studio/Aurora/Blueprint), auto-spin, Story Time narration & completion chimes",
-    "Cleaned up the Home screen footer by removing the Preview button"
+    "Bug fixes"
   ],
-  "sha256": "43c735fd68dc4b6442e8d7d11c5bd6bfc85b9147e10f0fa3e0cf7a297ab440f2"
+  "sha256": "b2e024c2be48a9ae2c6104f5893873fb7f2c61d78e1a7afa9650de766aefe5a2"
 }
