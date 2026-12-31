@@ -1,12 +1,12 @@
 {
-  "version": "1.0.28",
-  "versionCode": 29,
-  "releaseDate": "2026-12-30",
+  "version": "1.0.29",
+  "versionCode": 30,
+  "releaseDate": "2026-12-31",
   "title": "Bug fixes",
-  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v29/not-page.apk",
-  "sizeLabel": "6.9MB",
+  "downloadUrl": "https://github.com/appm01682-gif/notpage-updates/releases/download/v30/not-page.apk",
+  "sizeLabel": "7.1MB",
   "notes": [
     "Bug fixes"
   ],
-  "sha256": "b2e024c2be48a9ae2c6104f5893873fb7f2c61d78e1a7afa9650de766aefe5a2"
+  "sha256": "850e1b0fcc36a08ca183bfaa7ff3dec3bf38c7f201194d88e0eafe6ee20689ba"
 }
